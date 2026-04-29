@@ -55,6 +55,7 @@ namespace SerialCommunication
         private void buttonConnect_Click(object sender, EventArgs e)
         {
             // abc def ghi jkl
+            // abc def ghi jkl test
         }
     }
 }
